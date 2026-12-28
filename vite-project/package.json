@@ -13,7 +13,7 @@
     "dagre": "^0.8.5",
     "dagre-d3": "^0.6.4",
     "tippy.js": "^6.3.7",
-    "vue": "^3.5.13"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
